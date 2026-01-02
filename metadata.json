@@ -1,0 +1,8 @@
+{
+  "name": "FORM'EMPLOI BUSINESS",
+  "description": "Une plateforme ultra-moderne de gestion de formation et d'insertion professionnelle pilotée par l'intelligence artificielle pour l'évaluation psychotechnique et le suivi des coopératives.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
